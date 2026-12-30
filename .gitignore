@@ -1,0 +1,19 @@
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Java files
+*.class
+*.jar
+
+# Log files
+*.log
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
